@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火山图分析平台</title>
+<script src="https://cdn.jsdelivr.net/npm/shinylive/run/shinylive.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+Shinylive.run({
+  target: document.getElementById("root"),
+  code: "app.R",
+  packages: ["shiny", "ggplot2", "dplyr"]
+});
+</script>
+</body>
+</html>
